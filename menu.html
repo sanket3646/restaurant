@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  "name": "Gourmet Restaurant Menu",
+  "hasMenuSection": [
+    {
+      "@type": "MenuSection",
+      "name": "Starters",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Paneer Tikka",
+          "description": "Grilled paneer cubes with spices.",
+          "offers": {
+            "@type": "Offer",
+            "price": "250",
+            "priceCurrency": "INR"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Spring Rolls",
+          "description": "Crispy fried rolls with vegetables.",
+          "offers": {
+            "@type": "Offer",
+            "price": "180",
+            "priceCurrency": "INR"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Main Course",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Butter Chicken",
+          "description": "Creamy tomato curry with chicken.",
+          "offers": {
+            "@type": "Offer",
+            "price": "350",
+            "priceCurrency": "INR"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Veg Biryani",
+          "description": "Fragrant rice with vegetables.",
+          "offers": {
+            "@type": "Offer",
+            "price": "300",
+            "priceCurrency": "INR"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the delicious menu of Gourmet Restaurant featuring starters, main courses, desserts, and drinks.">
+  <title>Menu | Gourmet Restaurant</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-['Roboto']">
+
+  <!-- Navbar -->
+  <nav class="bg-gray-800 text-white shadow-lg">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">Gourmet Restaurant</h1>
+      <ul class="flex space-x-6">
+        <li><a href="index.html" class="hover:text-yellow-500">Home</a></li>
+        <li><a href="about.html" class="hover:text-yellow-500">About</a></li>
+        <li><a href="menu.html" class="hover:text-yellow-500 font-semibold">Menu</a></li>
+        <li><a href="gallery.html" class="hover:text-yellow-500">Gallery</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-500">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero / Banner -->
+  <section class="relative bg-cover bg-center h-80" style="background-image: url('assets/images/menu-hero.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-center text-center px-4">
+      <h2 class="text-4xl md:text-5xl font-bold text-yellow-400">Our Menu</h2>
+      <p class="text-white text-lg md:text-xl mt-4">Delicious dishes crafted with love and expertise.</p>
+    </div>
+  </section>
+
+  <!-- Menu Sections -->
+  <section class="py-16">
+    <div class="container mx-auto">
+      
+      <!-- Starters -->
+      <h3 class="text-3xl font-bold mb-8 text-center">Starters</h3>
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <div class="flex justify-between items-center border-b pb-4">
+          <div>
+            <h4 class="text-xl font-semibold">Bruschetta</h4>
+            <p class="text-gray-600">Grilled bread topped with tomato, basil, and olive oil.</p>
+          </div>
+          <span class="font-bold text-yellow-500">₹250</span>
+        </div>
+        <div class="flex justify-between items-center border-b pb-4">
+          <div>
+            <h4 class="text-xl font-semibold">Soup of the Day</h4>
+            <p class="text-gray-600">Freshly prepared seasonal soup served hot.</p>
+          </div>
+          <span class="font-bold text-yellow-500">₹200</span>
+        </div>
+      </div>
+
+      <!-- Main Courses -->
+      <h3 class="text-3xl font-bold mb-8 text-center">Main Course</h3>
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <div class="flex justify-between items-center border-b pb-4">
+          <div>
+            <h4 class="text-xl font-semibold">Grilled Steak</h4>
+            <p class="text-gray-600">Juicy steak with seasonal vegetables and sauces.</p>
+          </div>
+          <span class="font-bold text-yellow-500">₹750</span>
+        </div>
+        <div class="flex justify-between items-center border-b pb-4">
+          <div>
+            <h4 class="text-xl font-semibold">Seafood Platter</h4>
+            <p class="text-gray-600">Assorted fresh seafood served with lemon and herbs.</p>
+          </div>
+          <span class="font-bold text-yellow-500">₹950</span>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <h3 class="text-3xl font-bold mb-8 text-center">Desserts</h3>
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <div class="flex justify-between items-center border-b pb-4">
+          <div>
+            <h4 class="text-xl font-semibold">Chocolate Lava Cake</h4>
+            <p class="text-gray-600">Warm chocolate cake with molten center served with ice cream.</p>
+          </div>
+          <span class="font-bold text-yellow-500">₹300</span>
+        </div>
+        <div class="flex justify-between items-center border-b pb-4">
+          <div>
+            <h4 class="text-xl font-semibold">Fruit Tart</h4>
+            <p class="text-gray-600">Crispy tart filled with cream and topped with fresh fruits.</p>
+          </div>
+          <span class="font-bold text-yellow-500">₹280</span>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <h3 class="text-3xl font-bold mb-8 text-center">Drinks</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="flex justify-between items-center border-b pb-4">
+          <div>
+            <h4 class="text-xl font-semibold">Fresh Lemonade</h4>
+            <p class="text-gray-600">Refreshing homemade lemonade with a hint of mint.</p>
+          </div>
+          <span class="font-bold text-yellow-500">₹150</span>
+        </div>
+        <div class="flex justify-between items-center border-b pb-4">
+          <div>
+            <h4 class="text-xl font-semibold">Coffee / Tea</h4>
+            <p class="text-gray-600">Hot beverages to complement your meal.</p>
+          </div>
+          <span class="font-bold text-yellow-500">₹120</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="container mx-auto grid md:grid-cols-3 gap-8 text-center md:text-left">
+      <div>
+        <h4 class="font-bold mb-2">Gourmet Restaurant</h4>
+        <p>123 Food Street, Flavor Town, India</p>
+        <p>Open: Mon-Sun 10am - 11pm</p>
+      </div>
+      <div>
+        <h4 class="font-bold mb-2">Follow Us</h4>
+        <div class="flex justify-center md:justify-start gap-4">
+          <a href="#" class="hover:text-yellow-400">Facebook</a>
+          <a href="#" class="hover:text-yellow-400">Instagram</a>
+          <a href="#" class="hover:text-yellow-400">Twitter</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold mb-2">Contact</h4>
+        <p>Email: info@gourmet.com</p>
+        <p>Phone: +91 12345 67890</p>
+      </div>
+    </div>
+    <p class="text-center mt-6 text-gray-400">&copy; 2025 Gourmet Restaurant. All rights reserved.</p>
+  </footer>
+<!-- Custom CSS -->
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Custom JS -->
+<script src="assets/js/script.js"></script>
+<!-- Floating Buttons -->
+<div class="fixed bottom-6 right-6 flex flex-col space-y-4 z-50">
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/918830311231?text=Hello%20I%20would%20like%20to%20book%20a%20table%20at%20Gourmet%20Restaurant" target="_blank"
+     class="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition transform hover:scale-110">
+    <img src="assets\icons\whatsapp.svg" alt="WhatsApp" class="w-6 h-6">
+  </a>
+
+  <!-- Swiggy -->
+  <a href="assets\icons\swiggy.svg" target="_blank"
+     class="bg-orange-500 hover:bg-orange-600 text-white p-4 rounded-full shadow-lg transition transform hover:scale-110">
+    <img src="assets/icons/swiggy.svg" alt="Swiggy" class="w-6 h-6">
+  </a>
+
+  <!-- Call -->
+  <a href="tel:+911234567890"
+     class="bg-blue-500 hover:bg-blue-600 text-white p-4 rounded-full shadow-lg transition transform hover:scale-110">
+    <img src="assets\icons\drone.svg" alt="call" class="w-6 h-6">
+  </a>
+
+</div>
+<!-- Sticky Bottom Bar (Mobile Only) -->
+<div class="fixed bottom-0 left-0 w-full bg-gray-900 text-white flex justify-around items-center py-3 md:hidden z-50 shadow-lg">
+
+  <!-- Call -->
+  <a href="tel:+911234567890" class="flex flex-col items-center hover:text-yellow-400">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+        d="M3 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H5v2h2a2 2 0 012 2v2a2 2 0 01-2 2H5a2 2 0 01-2-2V5z"/>
+    </svg>
+    <span class="text-xs">Call</span>
+  </a>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/911234567890?text=Hello%20I%20would%20like%20to%20book%20a%20table%20at%20Gourmet%20Restaurant"
+     target="_blank" class="flex flex-col items-center hover:text-green-400">
+    <img src="assets/icons/whatsapp.svg" alt="WhatsApp" class="w-6 h-6 mb-1">
+    <span class="text-xs">WhatsApp</span>
+  </a>
+
+  <!-- Swiggy -->
+  <a href="https://www.swiggy.com/restaurants/gourmet-restaurant-flavor-town"
+     target="_blank" class="flex flex-col items-center hover:text-orange-400">
+    <img src="assets/icons/swiggy.svg" alt="Swiggy" class="w-6 h-6 mb-1">
+    <span class="text-xs">Order</span>
+  </a>
+
+</div>
+
+</body>
+</html>
